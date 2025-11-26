@@ -1,0 +1,15 @@
+/*
+ * Archivo de Estilos Personalizados - Proyecto Sistema de Reservas
+ * Autor: [Tu Nombre]
+ * Propósito: Sobrescribir estilos de Bootstrap o añadir estilos únicos.
+ */
+
+/* Ejemplo: Definir el color principal del fondo del cuerpo */
+body {
+    background-color: #f8f9fa; /* Gris claro */
+}
+
+/* Ejemplo: Estilo para la lista de reservas */
+.list-unstyled li {
+    font-size: 0.95rem;
+}
